@@ -1,0 +1,25 @@
+# Ignore prompt specification and local secrets/environments
+prompt.txt
+.env
+**/.env
+.venv/
+**/.venv/
+
+# Python caches & test artifacts
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+**/.pytest_cache/
+
+# Local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
